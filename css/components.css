@@ -1,7 +1,6 @@
 /* ==========================================================================
    Components
    ========================================================================== */
-
 /* ---------- Sheets of paper ---------- */
 .sheet {
   position: relative;
@@ -16,7 +15,6 @@
 .sheet > :last-child { margin-bottom: 0; }
 .sheet h2:first-child, .sheet h3:first-child { margin-top: 0; }
 
-/* A strip of yellowed tape holding a sheet to the wall. */
 .taped::before {
   content: '';
   position: absolute;
