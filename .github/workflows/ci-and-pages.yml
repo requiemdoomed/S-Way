@@ -1,5 +1,4 @@
 name: Test and deploy S-Way
-
 on:
   push:
     branches: [main]
